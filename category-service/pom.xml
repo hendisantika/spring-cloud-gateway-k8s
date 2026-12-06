@@ -15,7 +15,7 @@
 	<description>category-service</description>
 	<properties>
 		<java.version>25</java.version>
-		<feign-http.version>13.18</feign-http.version>
+		<feign-http.version>13.19</feign-http.version>
 	</properties>
 	<dependencies>
 		<dependency>
